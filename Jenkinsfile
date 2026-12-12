@@ -16,7 +16,7 @@ pipeline {
         
         stage('Test') {
             steps {
-                sh 'sh chmod +x ./test/sh && ./test/sh'
+                sh 'sh chmod +x ./test/sh && ./test.sh'
             }
         }
 
